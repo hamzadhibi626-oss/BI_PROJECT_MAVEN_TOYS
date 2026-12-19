@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LocalHost.MavenToysDW"
+  DTS:DTSID="{131915D6-1AB9-4D6C-B450-732A3DE3ED8F}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.;Initial Catalog=MavenToysDW;Provider=SQLOLEDB.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Package-{131915D6-1AB9-4D6C-B450-732A3DE3ED8F}LocalHost.MavenToysDW;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
